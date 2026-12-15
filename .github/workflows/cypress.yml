@@ -18,8 +18,6 @@ jobs:
 
       - name: Executar testes Cypress
         uses: cypress-io/github-action@v6
-        with:
-          browser: chrome
 
       - name: Salvar screenshots (em caso de falha)
         if: failure()
