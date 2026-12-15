@@ -1,5 +1,7 @@
 # 🚀 Mentoria Cypress Web
 
+[![Testes Cypress](https://github.com/carolfratta/mentoria-cypress-web/actions/workflows/cypress.yml/badge.svg)](https://github.com/carolfratta/mentoria-cypress-web/actions/workflows/cypress.yml)
+
 Projeto de automação de testes web desenvolvido com **Cypress**, utilizando **JavaScript**, **Page Object Model (POM)**, **Custom Commands** e **Faker** para geração de massa dinâmica.
 
 ---
